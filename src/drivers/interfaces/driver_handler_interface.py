@@ -1,13 +1,13 @@
-from abc import ABC, abstractclassmethod
+from abc import ABC, abstractmethod
 from typing import List
 
 
 class DriverHandlerInterface(ABC):
 
-    @abstractclassmethod
-    def standard_derivation(self, number: List[float]) -> float:
+    @abstractmethod
+    def standard_derivation(self, numbers: List[float]) -> float:
         pass
 
-    @abstractclassmethod
-    def variance(self, number: List[float]) -> float:
+    @abstractmethod
+    def variance(self, numbers: List[float]) -> float:
         pass
